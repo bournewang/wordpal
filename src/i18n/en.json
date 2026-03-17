@@ -1,0 +1,64 @@
+{
+  "app_name": "WordPal",
+  "onboarding": {
+    "title": "Welcome to WordPal",
+    "subtitle": "Choose your level",
+    "level": "Level",
+    "grade": "Grade",
+    "semester": "Semester",
+    "start": "Start Learning",
+    "next": "Next",
+    "back": "Back"
+  },
+  "home": {
+    "title": "Choose a Unit",
+    "pick_mode": "Pick Practice Mode",
+    "flashcard": "Flashcards",
+    "choice": "Multiple Choice",
+    "words_count": "words",
+    "progress": "Progress",
+    "new": "New",
+    "learning": "Learning",
+    "mastered": "Mastered",
+    "practice_remaining": "Practice remaining",
+    "all_words": "All",
+    "remaining": "Remaining"
+  },
+  "practice": {
+    "know": "Know",
+    "dont_know": "Don't Know",
+    "tap_to_flip": "Tap to flip",
+    "next": "Next",
+    "finish": "Finish",
+    "exit_title": "End practice?",
+    "exit_desc": "Progress for answered words will be saved.",
+    "exit_confirm": "End practice",
+    "exit_cancel": "Keep going",
+    "question": "{current} / {total}",
+    "replay": "Replay"
+  },
+  "results": {
+    "title": "Results",
+    "score": "Score",
+    "accuracy": "Accuracy",
+    "wrong_words": "Wrong Words",
+    "retry_wrong": "Retry Wrong Words",
+    "back_home": "Back to Home",
+    "perfect": "Perfect! All correct!",
+    "good": "Good job! Keep it up!",
+    "keep_going": "Keep going, you can do it!"
+  },
+  "settings": {
+    "title": "Settings",
+    "level": "Level",
+    "grade": "Grade",
+    "semester": "Semester",
+    "language": "Language",
+    "sync_hint": "Sign up to sync your progress",
+    "dismiss": "Maybe later"
+  },
+  "levels": {
+    "小学": "Primary",
+    "初中": "Middle School"
+  }
+}
