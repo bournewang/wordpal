@@ -4,8 +4,7 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "prebuild": "node scripts/build-words.js",
-    "dev": "node scripts/build-words.js && vite",
+    "dev": "vite",
     "build": "vite build",
     "preview": "vite preview"
   },
